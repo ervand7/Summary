@@ -1,0 +1,13 @@
+Hallucination = the model confidently makes something up.
+
+How to reduce:
+* Grounding — answer only from provided sources
+* Retrieval (RAG) — find relevant data first
+* Validation — check output against schema or facts
+* Allow "I don't know"
+
+Why it can't be eliminated:
+* The model predicts likely text, not truth
+
+Interview version:
+Hallucinations can be reduced with grounding, RAG, and validation, but never fully removed.

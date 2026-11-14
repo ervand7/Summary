@@ -3,7 +3,6 @@
 * Is this gateway mainly routing (edge proxy), or also auth + rate limiting + policy?
 * Is it for internal microservices, public APIs, or both?
 * Do we need request/response transformation (JSON ↔ gRPC, headers/body mapping)?
-* Do we need API versioning (`/v1`, `/v2`) and backward compatibility?
 * Do we support multi-tenant (different customers / orgs) with different policies?
 * Any monetization / plans (free/pro/enterprise quotas)?
 * Do we need developer portal features (API keys, docs, usage stats)?

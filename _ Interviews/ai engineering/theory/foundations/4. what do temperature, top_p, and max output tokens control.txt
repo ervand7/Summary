@@ -1,0 +1,11 @@
+* Temperature — randomness (low = stable, high = creative)
+* top_p — picks only from the most likely tokens
+* max output tokens — max answer length
+
+For a production agent:
+* Temperature 0–0.2
+* top_p default
+* max tokens = expected answer size
+
+Interview version:
+Temperature and top_p control randomness, max tokens limits length. Agents need low temperature.

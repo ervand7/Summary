@@ -1,0 +1,13 @@
+Prompt engineering = writing instructions so the model gives reliable output.
+
+* Zero-shot — instruction only
+* Few-shot — instruction + examples
+
+Reliability:
+* Clear task and constraints
+* Show the output format
+* Let the model say "I don't know"
+* Version prompts (`classify_v1`)
+
+Interview version:
+Prompt engineering is clear instructions plus examples. Few-shot is usually more reliable than zero-shot.

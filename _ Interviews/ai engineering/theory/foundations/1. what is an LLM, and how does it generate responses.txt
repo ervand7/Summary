@@ -1,0 +1,14 @@
+An LLM is a transformer model that predicts the next token.
+
+How it works:
+* Text → tokens
+* Attention looks at all previous tokens
+* Model picks the next token, then repeats
+
+Not a database:
+* No exact lookup of facts
+* Knowledge is stored in weights, not records
+* Same question can give different answers
+
+Interview version:
+An LLM generates text token by token based on probabilities, not by looking up facts.

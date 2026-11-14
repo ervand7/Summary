@@ -1,0 +1,12 @@
+* System — global rules and behavior
+* Developer — app instructions
+* User — the user's request
+* Assistant — the model's previous replies
+
+Priority:
+* System > developer > user
+* The user can't override higher-level rules
+
+Interview version:
+System and developer messages set the rules, the user gives the task,
+and assistant messages keep conversation history.

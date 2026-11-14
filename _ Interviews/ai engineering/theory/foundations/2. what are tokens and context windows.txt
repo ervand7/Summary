@@ -1,0 +1,12 @@
+Token = small piece of text (word or part of a word).
+Context window = max tokens per request (input + output).
+
+If the conversation is too long:
+* The request fails, or
+* Old messages must be dropped or summarized
+
+Key insight:
+* More tokens = higher cost and latency
+
+Interview version:
+The context window is the model's memory limit. When it's full, you trim or summarize history.

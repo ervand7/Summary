@@ -1,0 +1,9 @@
+* Context limits — can't see everything
+* Outdated knowledge — training cutoff
+* Nondeterminism — same prompt, different answers
+* Reasoning errors — confident but wrong
+* Security — prompt injection, data leaks
+
+Interview version:
+LLMs have limited context, stale knowledge, unstable outputs, logic errors, and security risks,
+so outputs must be grounded and validated.

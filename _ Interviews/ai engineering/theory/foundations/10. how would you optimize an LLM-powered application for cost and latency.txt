@@ -1,0 +1,8 @@
+* Tokens — shorter prompts and history
+* Model — smallest model that does the job
+* Caching — reuse repeated prompts and answers
+* Batching — group non-urgent requests
+* TTFT — use streaming so the first token arrives fast
+
+Interview version:
+Use fewer tokens, smaller models, caching, and batching. Stream to reduce TTFT.

@@ -1,0 +1,10 @@
+* JSON mode — output is valid JSON, but fields aren't guaranteed
+* Structured outputs — output must match a JSON Schema
+
+In production:
+* Use structured outputs
+* Validate on the backend anyway
+* Retry or fail if invalid
+
+Interview version:
+JSON mode guarantees valid JSON; a schema guarantees the right fields and types. Always validate.

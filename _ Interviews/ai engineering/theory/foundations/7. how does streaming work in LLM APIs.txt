@@ -1,0 +1,13 @@
+Streaming = the model sends tokens as it generates them (usually via SSE).
+
+Advantages:
+* User sees the answer faster (lower TTFT)
+* Generation can be cancelled early
+
+In a backend:
+* Call the API with `stream=true`
+* Forward chunks to the client over SSE
+* If the client disconnects, cancel the upstream request
+
+Interview version:
+Streaming sends tokens incrementally. The backend proxies chunks via SSE and handles cancel.
